@@ -6,7 +6,7 @@ Ceci permet d'utiliser un ESP8266 pour récupérer les informations d'un compteu
 
 - Compatible uniquement avec les linky en mode historique (mode standard non supporté)
    le mode actuel de votre linky peut-être consulté directement sur celui-ci.
-   Pour un linky, il Convient de changer la résistance d'entrée du TIC par une valeur plus faible (1.2k au lieu de 4.3k)
+   Pour un linky, il convient de changer la résistance d'entrée du TIC par une valeur plus faible (1kΩ ou 1.2kΩ au lieu de 4.7kΩ)
 # Aide mémoire pour le montage :
 
 - Illustration pour vérifier la polarité de l'optocoupleur et du mosfet:
