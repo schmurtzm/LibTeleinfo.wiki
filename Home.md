@@ -21,7 +21,7 @@ Si votre montage ne fonctionne pas utiliser un oscilloscope en sortie de TIC, pu
 ![](https://raw.githubusercontent.com/schmurtzm/LibTeleinfo/Autoconnect/doc/Teleinfo-Diag.png)
 
 Dans le but de diagnostiquer votre montage, vous pouvez également utiliser un FTDI connecté sur un PC sous Windows en vous inspirant de ce montage :
-![](https://raw.githubusercontent.com/schmurtzm/LibTeleinfo/Autoconnect/doc/FTDI-diag-schema.jpg)
+![](https://raw.githubusercontent.com/schmurtzm/LibTeleinfo/Autoconnect/doc/FTDI-diag-schema.png)
 
 
 Ensuite installez [termite](https://www.compuphase.com/software_termite.htm) avec le paramétrage suivant : 
